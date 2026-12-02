@@ -10,7 +10,6 @@ species_result <- get_species_result(
 )
 ```
 
-## Summary {-}
 
 
 ```{r, echo=FALSE, results='asis', warning=FALSE, message=FALSE}
@@ -35,7 +34,13 @@ render_expert_scores(species_result)
 
 
 
+
+
+
 **Šo sadaļu aizpildām manuāli no ekspertu aptaujām**
+
+
+
 
 
 
@@ -88,7 +93,13 @@ render_prioritization_summary(species_result)
 
 
 
+
+
+
 **Šo sadaļu aizpildām manuāli, izmntojot sagatavotās shēmas. Jāvienojas par to noformējumu**
+
+
+
 
 
 
