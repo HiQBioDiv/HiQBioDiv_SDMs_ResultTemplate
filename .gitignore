@@ -52,7 +52,9 @@ rsconnect/
 book/generated_figures/
 
 # gramata
-.pdf
+*.pdf
+/docs/HiQBioDiv-SDMs.pdf
+/docs/*.pdf
 
 # macos
 .DS_Store
