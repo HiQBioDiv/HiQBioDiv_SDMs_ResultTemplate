@@ -174,7 +174,7 @@ render_account_template <- function(
     ),
     prioritisation_assessment = c(
       "",
-      "Write the expert interpretation of conservation prioritization here.",
+      "Write the expert interpretation of conservation prioritisation here.",
       ""
     ),
     version_evolution = c(

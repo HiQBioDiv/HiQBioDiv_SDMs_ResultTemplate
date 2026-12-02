@@ -41,7 +41,7 @@ No. VPP-VARAM-Daba-2024/1-0002
 ```{r, eval=FALSE, echo=FALSE}
 
 # konsolē
-setwd("../")
+setwd("../") # jābūt pamata direktorijā
 source("render_book.R") # pirms stumšanas uz GitHub
 #bookdown::render_book(output_format = "bookdown::pdf_book")
 

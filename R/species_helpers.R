@@ -1262,15 +1262,6 @@ include_figure_files <- function(
         sep = ""
       )
       
-      if (nzchar(caption_text)) {
-        cat(
-          "\n\\par\\small\\textit{",
-          caption_text,
-          "}\\normalsize\n",
-          sep = ""
-        )
-      }
-      
       cat(
         "\\end{center}\n\n",
         sep = ""
@@ -1279,9 +1270,7 @@ include_figure_files <- function(
     } else {
       
       cat(
-        "![",
-        caption_text,
-        "](",
+        "![](",
         file,
         ")",
         sep = ""
@@ -1297,6 +1286,12 @@ include_figure_files <- function(
       }
       
       cat("\n\n")
+    }
+
+    # Ordinary Markdown, outside the LaTeX center environment.
+    # Pandoc handles emphasis and hyperlinks in both formats.
+    if (nzchar(caption_text)) {
+      cat("\n\n", caption_text, "\n\n", sep = "")
     }
   }
   
@@ -1392,13 +1387,9 @@ include_table_files <- function(
       )
     }
     
+    # Ordinary Markdown, as with figure captions.
     if (nzchar(caption_text)) {
-      cat(
-        "\n*",
-        caption_text,
-        "*\n\n",
-        sep = ""
-      )
+      cat("\n\n", caption_text, "\n\n", sep = "")
     }
   }
   
