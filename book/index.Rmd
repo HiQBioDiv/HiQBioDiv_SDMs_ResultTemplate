@@ -15,33 +15,105 @@ github-repo: HiQBioDiv/HiQBioDiv_SDMs_ResultTemplate
 
 # About {-}
 
-This book presents species distribution modelling results and their 
-post-processing for a HiQBioDiv taxonomic group: **grupas nosaukums**.
+This book presents species distribution modelling results and their subsequent 
+analyses for the HiQBioDiv taxonomic group: **grupas nosaukums**. It provides a 
+harmonised scientific and technical reference for understanding species–environment 
+relationships, evaluating the spatial distribution of predicted habitat suitability, 
+and supporting evidence-based biodiversity conservation and management in Latvia.
 
-In this document we use species distribution modelling (SDM) as a synonym to a 
-habitat suitability modelling (HSM). The main species-specific results are 
-habitat suitability map with most commonly used thresholds, variable importance 
-and response curves. The model fit is evaluated statistically and its quality is 
-assessed by species experts - both are documented here.
+## Contents and organisation {-}
 
-Derived from habitat suitability maps are results on associations with different 
-land use land cover (LULC) classes, conservation regimes and EU protected habitat. 
-Furthermore, site prioritization for species conservation is presented.
+In the context of this document, species distribution modelling (SDM) is used 
+synonymously with habitat suitability modelling (HSM), reflecting the primary 
+objective of estimating the relative environmental suitability of locations for 
+individual species, ecological niches or life stages.
 
-All the results (figures, tables and georeferenced files) are available at 
-**taxonomic group-specific zenodo repo**.
+The document introduces the terminology and methodological framework used 
+throughout the HiQBioDiv project, followed by individual species accounts 
+presented in a standardised format. Each account provides, where available:
 
-This research (project HiQBioDiv) is funded by the Latvian Ministry of Smart 
-Administration and Regional Development, project HiQBioDiv: High-resolution 
-quantification of biodiversity for conservation and management, 
-No. VPP-VARAM-Daba-2024/1-0002 
+-	a description of the final model, including data partitioning, sampling-bias 
+treatment and observation filtering;
+
+-	statistical evaluation of model performance, including comparisons with null 
+models and spatially independent testing on withheld data where applicable;
+
+-	expert assessment of ecological interpretability, spatial prediction quality 
+and applicability to conservation planning;
+
+-	documentation of model-version development and the principal modifications 
+leading to the selected final model;
+
+-	continuous habitat suitability maps and commonly used thresholds with expected 
+misclassification rates;
+
+-	environmental predictor importance and marginal response functions explaining 
+what forms the habitat suitability;
+
+-	associations between predicted habitat suitability and land use/land cover (LULC), 
+conservation regimes, Natura 2000 areas and EU protected habitats;
+
+-	single-species spatial conservation prioritisation, accounting for habitat 
+suitability and spatial connectivity.
+
+## Intended use and limitations {-}
+
+This document is primarily intended for species experts, ecologists, conservation 
+practitioners, environmental authorities, spatial planners and researchers involved 
+in biodiversity assessment, conservation planning and land management. It also serves 
+as a reference for environmental impact assessments, identification of potential 
+survey locations, evaluation of conservation-area coverage and development of 
+multi-species conservation strategies.
+
+The presented habitat suitability maps are model-based predictions and should not 
+be interpreted as inventories of confirmed species occurrences, **direct** estimates 
+of occupancy probability, population abundance or population density. Similarly, 
+areas of low predicted suitability do not necessarily indicate species absence, and 
+areas of high predicted suitability do not guarantee species presence. The associations 
+derived from habitat suitability maps describe spatial relationships between predicted 
+suitability and environmental or conservation categories. They do not necessarily 
+demonstrate behavioural habitat selection or causal ecological relationships. 
+The conservation prioritisation results identify areas of relative importance 
+under the specified modelling assumptions and conservation objectives. They 
+represent one component of the evidence required for conservation decision-making 
+rather than **definitive** recommendations for establishing protected areas, 
+changing conservation regimes or implementing site-specific management measures.
+
+The applicability of individual models varies across species and is influenced by 
+the availability and quality of occurrence records, environmental predictors, 
+species ecology and methodological limitations. Statistical evaluation and expert 
+assessment should therefore be considered jointly when interpreting and applying the 
+results. The presented outputs should be used alongside other available ecological 
+information, field observations and relevant expert knowledge.
+
+This document is not intended to provide a comprehensive account of species 
+ecology, population status, conservation status or management requirements, nor 
+does it replace targeted field surveys or formal conservation assessments.
+
+## Data availability {-}
+
+This book primarily serves as an accessible and documented presentation of the 
+modelling results. The accompanying figures, tables, georeferenced spatial datasets 
+and associated metadata are available in 
+the [taxonomic group-specific Zenodo repository](https://zenodo.org/communities/hiqbiodiv/records?q=&l=list&p=1&s=10&sort=newest). 
+These resources facilitate further analyses, integration with other 
+spatial datasets and reuse in research and practical conservation planning.
+
+## Funding {-}
+
+This research was conducted within the project "HiQBioDiv: High-resolution 
+quantification of biodiversity for conservation and management" 
+(No. VPP-VARAM-Daba-2024/1-0002), funded by the Latvian Ministry of Smart 
+Administration and Regional Development.
+
+
 
 
 
 ```{r, eval=FALSE, echo=FALSE}
 
 # konsolē
-setwd("../") # jābūt pamata direktorijā
+setwd("../") # jābūt pamata (.Rproj) direktorijā
 source("render_book.R") # pirms stumšanas uz GitHub
 #bookdown::render_book(output_format = "bookdown::pdf_book")
 
@@ -60,39 +132,12 @@ bookdown::render_book("index.Rmd",
 ```
 
 
-
-## Repository structure
-
-- `book/` — Bookdown source
-- `book/species/` — automatically generated species accounts
-- `book/templates/` — species-account templates
-- `data/species.csv` — species/account metadata
-- `data/result_manifest.csv` — expected model outputs
-- `R/` — rendering and helper functions
-- `docs/` — rendered website published through GitHub Pages
-- `render_book.R` — complete synchronisation and rendering workflow
-
-## Creating a new result repository
-
-1. Create a new repository using this repository as a GitHub template.
-2. Update `data/species.csv`.
-3. Configure the result directories.
-4. Run:
-
-```r
-source("render_book.R")
-```
-
-
 Ik sugu grupai manuāli koriģējamās vietas:
 
 - Rmd
 
 
 - csv
-
-Ik sugai manuāli koriģējamās vietas (Rmd):
-
 
 
 Darbu secība:

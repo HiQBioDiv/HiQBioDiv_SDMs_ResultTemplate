@@ -1,7 +1,8 @@
 # Terminology and acronyms
 
 
-This chapter defines the principal abbreviations and methodological terms used throughout the workflow and species accounts.
+This chapter defines the principal abbreviations and methodological terms used 
+throughout the workflow and species accounts.
 
 ## Acronyms and abbreviations {-}
 
@@ -10,7 +11,7 @@ This chapter defines the principal abbreviations and methodological terms used t
 model to rank occurrence locations above background locations. AUC ranges from 0.5, 
 indicating discrimination no better than random expectation, to 1, indicating 
 perfect discrimination. In presence-background models, it is sensitive to the 
-extent and composition of the background region [@Lobo2008AUC]
+extent and composition of the background region [@Lobo2008AUC].
 
 **CBI - Continuous Boyce Index**  
 : A presence-only model-evaluation metric assessing whether observed occurrence 
@@ -20,9 +21,9 @@ and occurrence data, values near 0 indicate performance close to random
 expectation, and negative values indicate an inverse relationship [@Hirzel2006Boyce].
 
 **EGV - Ecogeographical variable**  
-: An environmental predictor used in habitat-suitability modelling. EGVs used in 
-this project describe climate, topography, soils, hydrology, land use and land 
-cover, Earth-observation products, landscape structure, and other 
+: An environmental predictor used in habitat suitability modelling. EGVs used in 
+this project describe climate, topography, soils, hydrology, land use/land cover, 
+Earth-observation products, landscape structure, and other 
 environmental characteristics. Many EGVs are available at several spatial scales.
 
 **HSM - Habitat suitability model/map**  
@@ -30,9 +31,9 @@ environmental characteristics. Many EGVs are available at several spatial scales
 suitability or its spatial prediction. Where ambiguity is possible, the 
 terms *habitat suitability model* and *habitat suitability map* are written in full.
 
-**LULC - Land use and land cover**  
-: Classification of the terrestrial surface according to land use and land-cover 
-characteristics. LULC information is used both as environmental information and 
+**LULC - Land use/land cover**  
+: Classification of the terrestrial surface according to land use/land cover 
+characteristics. LULC information is used both to characterise environmental conditions and 
 to evaluate changes occurring between the year of a species observation and 2024.
 
 **ORMTP - Minimum-training-presence omission rate**  
@@ -42,7 +43,10 @@ definition. Values above zero indicate that some evaluation occurrences receive
 suitability values below all training occurrences [@Kass2021ENMeval].
 
 **OR10 - 10% omission rate**  
-: The proportion of evaluation occurrences falling below the suitability threshold defined by the 10th percentile of predictions at training occurrences. Values around 0.10 are expected by construction for training data; substantially larger evaluation values indicate poorer transfer to withheld data [@Kass2021ENMeval].
+: The proportion of evaluation occurrences falling below the suitability threshold 
+defined by the 10th percentile of predictions at training occurrences. Values 
+around 0.10 are expected by construction for training data; substantially larger 
+evaluation values indicate poorer transfer to withheld data [@Kass2021ENMeval].
 
 **SDM - Species distribution model**  
 : A statistical model relating species occurrence information to environmental 
@@ -71,7 +75,7 @@ resolution of 100 m × 100 m, corresponding to an area of 1 ha.
 
 **Association**  
 : In this book, a descriptive relationship between predicted habitat suitability 
-and a land-use, habitat, Natura 2000, or conservation-regime category. Association 
+and a land use, habitat, Natura 2000, or conservation-regime category. Association 
 does not imply a causal effect or behavioural habitat selection.
 
 **Apparent population**  
@@ -90,10 +94,15 @@ assumed to represent confirmed species absences.
 used as a probability surface when sampling background locations so that background 
 sampling better reflects the spatial structure of species-recording effort.
 
+**CAZMAX**  
+: The Zonation marginal-loss rule used for the single-species prioritisation 
+analyses in this book. It determines how the conservation value lost when cells 
+are removed contributes to the hierarchical ranking of sites.
+
 **Cloglog suitability**  
 : Habitat suitability expressed using the complementary log-log transformation 
 of Maxent predictions. Values range from 0 to 1 and are used as the principal 
-continuous habitat-suitability output in this workflow.
+continuous habitat suitability output in this workflow.
 
 **Conservation-priority rank**  
 : The continuous rank produced by Zonation, ranging from low-ranking to 
@@ -102,7 +111,7 @@ relative contribution to the specified single-species conservation objective.
 
 **Continuous relative suitability index**  
 : An index describing whether predicted habitat suitability is disproportionately 
-concentrated within a land-use, habitat, or conservation category relative to 
+concentrated within a land use/land cover, habitat, or conservation category relative to 
 the area occupied by that category. It is calculated as the proportion of total 
 predicted suitability occurring in a category divided by the proportion of 
 the total area represented by that category. A value of 1 indicates proportional 
@@ -166,16 +175,16 @@ the point where the apparent-population and extinction-risk-proxy curves are clo
 **Secondary priority area**  
 : A broader candidate conservation-priority area derived from the Zonation 
 performance curve and the proportion of total suitability retained above the 
-selected habitat-suitability threshold. It is reported only when it encompasses 
+selected habitat suitability threshold. It is reported only when it encompasses 
 a larger area than the primary priority area.
 
 **Sensitivity**  
 : The proportion of occurrence locations correctly classified as suitable at a 
-specified habitat-suitability threshold.
+specified habitat suitability threshold.
 
 **Specificity**  
 : The proportion of background locations correctly classified below a specified 
-habitat-suitability threshold. In presence-background modelling, specificity 
+habitat suitability threshold. In presence-background modelling, specificity 
 refers to discrimination against sampled background rather than confirmed species 
 absences.
 
@@ -184,10 +193,10 @@ absences.
 to be more similar than those farther apart. Its estimated range is used to 
 inform the spatial scale of data partitioning and model evaluation.
 
-**Target-group approach**  
+**Target group approach**  
 : A sampling-bias correction method in which occurrence records from a group of 
 similarly surveyed species are used to approximate spatial variation in recording 
-effort. In this project, target-group information can additionally be weighted 
+effort. In this project, target group information can additionally be weighted 
 according to temporal overlap in recording activity.
 
 **Threshold**  
@@ -202,7 +211,3 @@ according to their contribution to conservation objectives. In this project,
 Zonation is applied separately to each species before subsequent multi-species 
 prioritisation.
 
-**CAZMAX**  
-: The Zonation marginal-loss rule used for the single-species prioritisation 
-analyses in this book. It determines how the conservation value lost when cells 
-are removed contributes to the hierarchical ranking of sites.

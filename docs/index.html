@@ -58,71 +58,6 @@ HiQBioDiv taxonomic group: <strong>grupas nosaukums</strong>.</p>" />
 <script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
 
 
-<style type="text/css">
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-    color: #aaaaaa;
-  }
-pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-}
-code span.al { color: #ff0000; font-weight: bold; } /* Alert */
-code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
-code span.at { color: #7d9029; } /* Attribute */
-code span.bn { color: #40a070; } /* BaseN */
-code span.bu { color: #008000; } /* BuiltIn */
-code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
-code span.ch { color: #4070a0; } /* Char */
-code span.cn { color: #880000; } /* Constant */
-code span.co { color: #60a0b0; font-style: italic; } /* Comment */
-code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
-code span.do { color: #ba2121; font-style: italic; } /* Documentation */
-code span.dt { color: #902000; } /* DataType */
-code span.dv { color: #40a070; } /* DecVal */
-code span.er { color: #ff0000; font-weight: bold; } /* Error */
-code span.ex { } /* Extension */
-code span.fl { color: #40a070; } /* Float */
-code span.fu { color: #06287e; } /* Function */
-code span.im { color: #008000; font-weight: bold; } /* Import */
-code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
-code span.kw { color: #007020; font-weight: bold; } /* Keyword */
-code span.op { color: #666666; } /* Operator */
-code span.ot { color: #007020; } /* Other */
-code span.pp { color: #bc7a00; } /* Preprocessor */
-code span.sc { color: #4070a0; } /* SpecialChar */
-code span.ss { color: #bb6688; } /* SpecialString */
-code span.st { color: #4070a0; } /* String */
-code span.va { color: #19177c; } /* Variable */
-code span.vs { color: #4070a0; } /* VerbatimString */
-code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
-</style>
 
 <style type="text/css">
   
@@ -169,8 +104,10 @@ div.csl-indent {
 <li class="divider"></li>
 <li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>About</a>
 <ul>
-<li class="chapter" data-level="0.1" data-path="index.html"><a href="index.html#repository-structure"><i class="fa fa-check"></i><b>0.1</b> Repository structure</a></li>
-<li class="chapter" data-level="0.2" data-path="index.html"><a href="index.html#creating-a-new-result-repository"><i class="fa fa-check"></i><b>0.2</b> Creating a new result repository</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#contents-and-organisation"><i class="fa fa-check"></i>Contents and organisation</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#intended-use-and-limitations"><i class="fa fa-check"></i>Intended use and limitations</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#data-availability"><i class="fa fa-check"></i>Data availability</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#funding"><i class="fa fa-check"></i>Funding</a></li>
 </ul></li>
 <li class="chapter" data-level="1" data-path="terminology-and-acronyms.html"><a href="terminology-and-acronyms.html"><i class="fa fa-check"></i><b>1</b> Terminology and acronyms</a>
 <ul>
@@ -617,52 +554,90 @@ div.csl-indent {
 </div>
 <div id="about" class="section level1 unnumbered hasAnchor">
 <h1>About<a href="index.html#about" class="anchor-section" aria-label="Anchor link to header"></a></h1>
-<p>This book presents species distribution modelling results and their
-post-processing for a HiQBioDiv taxonomic group: <strong>grupas nosaukums</strong>.</p>
-<p>In this document we use species distribution modelling (SDM) as a synonym to a
-habitat suitability modelling (HSM). The main species-specific results are
-habitat suitability map with most commonly used thresholds, variable importance
-and response curves. The model fit is evaluated statistically and its quality is
-assessed by species experts - both are documented here.</p>
-<p>Derived from habitat suitability maps are results on associations with different
-land use land cover (LULC) classes, conservation regimes and EU protected habitat.
-Furthermore, site prioritization for species conservation is presented.</p>
-<p>All the results (figures, tables and georeferenced files) are available at
-<strong>taxonomic group-specific zenodo repo</strong>.</p>
-<p>This research (project HiQBioDiv) is funded by the Latvian Ministry of Smart
-Administration and Regional Development, project HiQBioDiv: High-resolution
-quantification of biodiversity for conservation and management,
-No. VPP-VARAM-Daba-2024/1-0002</p>
-<div id="repository-structure" class="section level2 hasAnchor" number="0.1">
-<h2><span class="header-section-number">0.1</span> Repository structure<a href="index.html#repository-structure" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>This book presents species distribution modelling results and their subsequent
+analyses for the HiQBioDiv taxonomic group: <strong>grupas nosaukums</strong>. It provides a
+harmonised scientific and technical reference for understanding species–environment
+relationships, evaluating the spatial distribution of predicted habitat suitability,
+and supporting evidence-based biodiversity conservation and management in Latvia.</p>
+<div id="contents-and-organisation" class="section level2 unnumbered hasAnchor">
+<h2>Contents and organisation<a href="index.html#contents-and-organisation" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>In the context of this document, species distribution modelling (SDM) is used
+synonymously with habitat suitability modelling (HSM), reflecting the primary
+objective of estimating the relative environmental suitability of locations for
+individual species, ecological niches or life stages.</p>
+<p>The document introduces the terminology and methodological framework used
+throughout the HiQBioDiv project, followed by individual species accounts
+presented in a standardised format. Each account provides, where available:</p>
 <ul>
-<li><code>book/</code> — Bookdown source</li>
-<li><code>book/species/</code> — automatically generated species accounts</li>
-<li><code>book/templates/</code> — species-account templates</li>
-<li><code>data/species.csv</code> — species/account metadata</li>
-<li><code>data/result_manifest.csv</code> — expected model outputs</li>
-<li><code>R/</code> — rendering and helper functions</li>
-<li><code>docs/</code> — rendered website published through GitHub Pages</li>
-<li><code>render_book.R</code> — complete synchronisation and rendering workflow</li>
+<li><p>a description of the final model, including data partitioning, sampling-bias
+treatment and observation filtering;</p></li>
+<li><p>statistical evaluation of model performance, including comparisons with null
+models and spatially independent testing on withheld data where applicable;</p></li>
+<li><p>expert assessment of ecological interpretability, spatial prediction quality
+and applicability to conservation planning;</p></li>
+<li><p>documentation of model-version development and the principal modifications
+leading to the selected final model;</p></li>
+<li><p>continuous habitat suitability maps and commonly used thresholds with expected
+misclassification rates;</p></li>
+<li><p>environmental predictor importance and marginal response functions explaining
+what forms the habitat suitability;</p></li>
+<li><p>associations between predicted habitat suitability and land use/land cover (LULC),
+conservation regimes, Natura 2000 areas and EU protected habitats;</p></li>
+<li><p>single-species spatial conservation prioritisation, accounting for habitat
+suitability and spatial connectivity.</p></li>
 </ul>
 </div>
-<div id="creating-a-new-result-repository" class="section level2 hasAnchor" number="0.2">
-<h2><span class="header-section-number">0.2</span> Creating a new result repository<a href="index.html#creating-a-new-result-repository" class="anchor-section" aria-label="Anchor link to header"></a></h2>
-<ol style="list-style-type: decimal">
-<li>Create a new repository using this repository as a GitHub template.</li>
-<li>Update <code>data/species.csv</code>.</li>
-<li>Configure the result directories.</li>
-<li>Run:</li>
-</ol>
-<details class=chunk-details><summary class=chunk-summary><span class=chunk-summary-text>Code</span></summary>
-<div class="sourceCode" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="index.html#cb1-1" tabindex="-1"></a><span class="fu">source</span>(<span class="st">&quot;render_book.R&quot;</span>)</span></code></pre></div>
-</details>
+<div id="intended-use-and-limitations" class="section level2 unnumbered hasAnchor">
+<h2>Intended use and limitations<a href="index.html#intended-use-and-limitations" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>This document is primarily intended for species experts, ecologists, conservation
+practitioners, environmental authorities, spatial planners and researchers involved
+in biodiversity assessment, conservation planning and land management. It also serves
+as a reference for environmental impact assessments, identification of potential
+survey locations, evaluation of conservation-area coverage and development of
+multi-species conservation strategies.</p>
+<p>The presented habitat suitability maps are model-based predictions and should not
+be interpreted as inventories of confirmed species occurrences, <strong>direct</strong> estimates
+of occupancy probability, population abundance or population density. Similarly,
+areas of low predicted suitability do not necessarily indicate species absence, and
+areas of high predicted suitability do not guarantee species presence. The associations
+derived from habitat suitability maps describe spatial relationships between predicted
+suitability and environmental or conservation categories. They do not necessarily
+demonstrate behavioural habitat selection or causal ecological relationships.
+The conservation prioritisation results identify areas of relative importance
+under the specified modelling assumptions and conservation objectives. They
+represent one component of the evidence required for conservation decision-making
+rather than <strong>definitive</strong> recommendations for establishing protected areas,
+changing conservation regimes or implementing site-specific management measures.</p>
+<p>The applicability of individual models varies across species and is influenced by
+the availability and quality of occurrence records, environmental predictors,
+species ecology and methodological limitations. Statistical evaluation and expert
+assessment should therefore be considered jointly when interpreting and applying the
+results. The presented outputs should be used alongside other available ecological
+information, field observations and relevant expert knowledge.</p>
+<p>This document is not intended to provide a comprehensive account of species
+ecology, population status, conservation status or management requirements, nor
+does it replace targeted field surveys or formal conservation assessments.</p>
+</div>
+<div id="data-availability" class="section level2 unnumbered hasAnchor">
+<h2>Data availability<a href="index.html#data-availability" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>This book primarily serves as an accessible and documented presentation of the
+modelling results. The accompanying figures, tables, georeferenced spatial datasets
+and associated metadata are available in
+the <a href="https://zenodo.org/communities/hiqbiodiv/records?q=&amp;l=list&amp;p=1&amp;s=10&amp;sort=newest">taxonomic group-specific Zenodo repository</a>.
+These resources facilitate further analyses, integration with other
+spatial datasets and reuse in research and practical conservation planning.</p>
+</div>
+<div id="funding" class="section level2 unnumbered hasAnchor">
+<h2>Funding<a href="index.html#funding" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>This research was conducted within the project “HiQBioDiv: High-resolution
+quantification of biodiversity for conservation and management”
+(No. VPP-VARAM-Daba-2024/1-0002), funded by the Latvian Ministry of Smart
+Administration and Regional Development.</p>
 <p>Ik sugu grupai manuāli koriģējamās vietas:</p>
 <ul>
 <li><p>Rmd</p></li>
 <li><p>csv</p></li>
 </ul>
-<p>Ik sugai manuāli koriģējamās vietas (Rmd):</p>
 <p>Darbu secība:</p>
 <ol style="list-style-type: decimal">
 <li><p>sakārto ./book/results/</p></li>

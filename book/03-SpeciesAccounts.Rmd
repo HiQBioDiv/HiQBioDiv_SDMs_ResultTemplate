@@ -5,14 +5,14 @@ among species and model variants. Most of the content is generated automatically
 from the modelling outputs and summary tables, while selected sections contain 
 expert-written interpretation and contextual information. Each species account 
 therefore combines model configuration, statistical evaluation, expert assessment, 
-habitat-suitability outputs, ecological associations, and conservation-prioritisation 
+habitat suitability outputs, ecological associations, and conservation-prioritisation 
 results within a common structure.
 
 Each account begins with a **Summary** section that provides a concise overview 
 of the model and its evaluation. This section includes:
 
 - **Model description**, summarising the data partitioning, treatment of 
-sampling bias, land-use/land-cover change filtering, and sample sizes used for 
+sampling bias, LULC change filtering, and sample sizes used for 
 model fitting and evaluation.
 
 - **Expert assessment scores**, describing the ecological interpretability of 
@@ -31,11 +31,11 @@ and, where needed, providing species-specific interpretation of modelling decisi
 
 The **Summary** is followed by a set of standardised model outputs:
 
-- **Habitat suitability**, showing the final continuous habitat-suitability 
+- **Habitat suitability**, showing the final continuous habitat suitability 
 prediction across Latvia.
 
-- **Model thresholds**, presenting alternative threshold values and their 
-associated omission rates.
+- **Model thresholds** calculated using different threshold-selection criteria, 
+with associated predicted area fractions and training and (when available) test omission rates.
 
 - **Variable importance**, summarising the relative contribution of predictors 
 retained in the final model.
@@ -44,7 +44,7 @@ retained in the final model.
 suitability and individual environmental predictors.
 
 - **Habitat and conservation associations**, comparing the distribution of 
-predicted suitability among broad land-use classes, Natura 2000 areas, protected 
+predicted suitability among broad LULC classes, Natura 2000 areas, protected 
 habitat groups, individual EU protected habitat types, and conservation regimes.
 
 - **Conservation prioritisation**, presenting the continuous site-priority 
@@ -57,4 +57,4 @@ performance, expert assessment, and conservation-prioritisation outcomes rather
 than differences in reporting format.
 
 All the results (figures, tables and georeferenced files) are available at 
-**taxonomic group-specific zenodo repo**.
+[taxonomic group-specific Zenodo repository](https://zenodo.org/communities/hiqbiodiv/records?q=&l=list&p=1&s=10&sort=newest).

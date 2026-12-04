@@ -257,7 +257,7 @@ format_lulc_component <- function(
     scale,
     
     cell =
-      "within the 1-ha analysis cell",
+      "within the 1 ha analysis cell",
     
     home_range =
       "within the home-range radius around the analysis cell"
@@ -270,7 +270,7 @@ format_lulc_component <- function(
       paste0(
         "accumulated LULC change ",
         scale_text,
-        " was not evaluated"
+        " was not used for observation filtering"
       )
     )
   }
@@ -1083,11 +1083,11 @@ render_prioritization_summary <- function(row) {
     
     cat(
       "For comparison, the area classified as suitable using the maximum training sensitivity plus specificity ",
-      "habitat-suitability threshold contains **",
+      "habitat suitability threshold contains **",
       fmt_pct(
         row$propHSsuit
       ),
-      "** of the summed continuous habitat suitability.\n\n",
+      "** of the apparent population.\n\n",
       sep = ""
     )
   }
@@ -1322,12 +1322,105 @@ read_table_file <- function(path) {
   )
 }
 
+threshold_table_caption <- function(tab) {
+  
+  fields <- names(tab)
+  
+  has_test <- any(
+    c("Test omission rate", "P-values") %in% fields
+  )
+  
+  parts <- c(
+    paste(
+      "**Minimum training presence (MTP)** retains all",
+      "training occurrences."
+    ),
+    paste(
+      "**Equal sensitivity and specificity (ESS)**",
+      "minimises the difference between sensitivity",
+      "and specificity."
+    ),
+    paste(
+      "**Maximum sensitivity plus specificity (MSS)**",
+      "maximises the sum of sensitivity and specificity."
+    )
+  )
+  
+  if (has_test) {
+    parts <- c(
+      parts,
+      paste(
+        "ESS and MSS thresholds are calculated separately",
+        "using training and independent test data."
+      )
+    )
+  }
+  
+  if ("Cloglog value" %in% fields) {
+    parts <- c(
+      parts,
+      paste(
+        "**Cloglog value** indicates the continuous",
+        "habitat suitability threshold."
+      )
+    )
+  }
+  
+  if ("Fractional predicted area" %in% fields) {
+    parts <- c(
+      parts,
+      paste(
+        "**Fractional predicted area** represents the",
+        "proportion of training background locations",
+        "classified as suitable."
+      )
+    )
+  }
+  
+  if ("Training omission rate" %in% fields) {
+    parts <- c(
+      parts,
+      paste(
+        "**Training omission rate** represents the",
+        "proportion of training occurrences",
+        "classified as unsuitable."
+      )
+    )
+  }
+  
+  if ("Test omission rate" %in% fields) {
+    parts <- c(
+      parts,
+      paste(
+        "**Test omission rate** reports the omission",
+        "statistic for independent test data",
+        "as calculated by SDMtune."
+      )
+    )
+  }
+  
+  if ("P-values" %in% fields) {
+    parts <- c(
+      parts,
+      paste(
+        "**P-values** are obtained from the one-tailed",
+        "exact binomial test implemented in SDMtune,",
+        "intended to assess whether predictions perform",
+        "better than expected by chance."
+      )
+    )
+  }
+  
+  paste(parts, collapse = " ")
+}
+
 include_table_files <- function(
     files,
     title = NULL,
     description = NULL,
     caption = NULL,
-    width = NULL) {
+    width = NULL,
+    key = NULL) {
   
   if (!length(files)) return(invisible(NULL))
   
@@ -1351,6 +1444,12 @@ include_table_files <- function(
   for (file in files) {
     
     tab <- read_table_file(file)
+    
+    dynamic_caption <- ""
+    
+    if (identical(key, "thresholds")) {
+      dynamic_caption <- threshold_table_caption(tab)
+    }
     
     if (knitr::is_latex_output()) {
       
@@ -1382,6 +1481,15 @@ include_table_files <- function(
       cat(
         "\n",
         as.character(html_table),
+        "\n\n",
+        sep = ""
+      )
+    }
+    
+    if (nzchar(dynamic_caption)) {
+      cat(
+        "\n\n",
+        dynamic_caption,
         "\n\n",
         sep = ""
       )
@@ -1429,7 +1537,8 @@ render_manifest_item <- function(item, result_dir, strict = FALSE) {
       files,
       title = item$title,
       description = item$description,
-      caption = item$caption
+      caption = item$caption,
+      key = item$key[[1L]]
     ),
     stop("Unsupported manifest type: ", item$type[[1L]], call. = FALSE)
   )
